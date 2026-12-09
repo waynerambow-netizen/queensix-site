@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QueenSix: a tournament night, start to finish</title>
+<meta name="description" content="Watch a whole poker tournament night run on QueenSix for Mac, from the seat draw to the season standings.">
+<link rel="canonical" href="https://queensix.ca/film/">
+<meta property="og:title" content="QueenSix: a tournament night, start to finish">
+<meta property="og:description" content="Watch a whole poker tournament night run on QueenSix for Mac, from the seat draw to the season standings.">
+<meta property="og:url" content="https://queensix.ca/film/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://queensix.ca/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The QueenSix logo over an illustrated card room">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="film.css">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+<div class="run"></div>
+<div class="stage" id="stage"></div>
+<div class="top"><a class="home" href="../"><img class="logo" src="media/logo-gold.avif" alt="QueenSix home"></a><div class="tr"><button class="pb snd" id="snd" type="button" aria-pressed="false" aria-label="Sound">&#128264;<span> Sound off</span></button><button class="pb" id="pb" type="button">&#9654; Play the night</button><a class="cta" href="#finish" id="get">Get QueenSix</a></div></div>
+<div class="copy" id="copy">
+ <div class="eyebrow" id="eb"></div>
+ <h1 id="h1"></h1>
+ <div id="lines"></div>
+ <button class="hero" id="hero" type="button">&#9654;&nbsp; Play the night<small>about 2½ minutes</small></button>
+</div>
+<div class="pager" id="pager"></div>
+<div class="hint">Scroll</div>
+<section class="finish" id="finish">
+ <div class="in">
+  <h2>Run the night.<br>Keep the season.</h2>
+  <p class="lede">Your Mac runs the game; your TV shows the room.</p>
+  <p class="fine">For Mac. Your TV connects to your Mac with an HDMI cable (or an adapter) and works as a second display.</p>
+  <div class="row"><span class="cta soon">Coming soon to the Mac App Store</span><a class="ghost" href="#tv">How the TV works</a><a class="ghost" href="#pricing">Pricing</a><a class="ghost" href="../support/">Support and FAQ</a></div>
+  <div class="steps" id="tv">
+   <div>
+    <h3>Three steps to the big screen.</h3>
+    <ol>
+     <li>Connect your Mac to the TV with an HDMI cable or adapter.</li>
+     <li>Drag the <b>Live Display</b> window onto the TV and maximise it.</li>
+     <li>Use the <b>Seating</b> and <b>Live Game</b> buttons at the top of the director window to choose what the room sees.</li>
+    </ol>
+   </div>
+   <div><img src="media/e1-tv-seating-p1.avif" alt="The QueenSix Live Display showing the seating for Table 1" loading="lazy" width="1440" height="810"><small>The real Live Display, seating view.</small></div>
+  </div>
+  <div class="sec" id="features">
+   <div class="kick">What QueenSix does</div>
+   <div class="cards three">
+    <div class="card"><h4>The night.</h4><p>Seat draw, busts, rebuys, add-ons and bounties in one app, with payouts worked out for you. Undo the last bust, knockout and bounty chip included.</p></div>
+    <div class="card"><h4>The season.</h4><p>Leagues, seasons, a points formula you can see, season standings on the TV after every game, and an all-time leaderboard in the app.</p></div>
+    <div class="card"><h4>Your data, your Mac.</h4><p>QueenSix keeps your league on your Mac. There's no account and no cloud, and your players' details aren't sent to us.</p></div>
+   </div>
+   <div class="card wide"><h4>Reporting and player history.</h4><p>After every game, the results show each player's place, prize, bounty and points, and you can export them as a CSV file. Across the season, the standings show points, knockouts, top-three finishes, games played and averages, with a knockout leaderboard and an all-time leaderboard. Players you archive keep their history; they just drop out of the lists when you set up a game.</p></div>
+  </div>
+  <div class="sec split" id="switch">
+   <div><div class="kick">Switching to QueenSix</div><h3>Bring your history with you.</h3>
+    <p>Results history import by CSV, from a 43-column or a simple 9-column file, with a duplicate check.</p>
+    <p class="note">Game dates aren't carried over from 43-column files: check them after import.</p></div>
+   <div><img src="media/s4-e1-season-standings-director.avif" alt="The QueenSix season standings in the director window" loading="lazy" width="1440" height="900"><small>Season standings in the director window (test league, made-up players, money amounts hidden).</small></div>
+  </div>
+  <div class="sec" id="pricing">
+   <div class="kick">Pricing</div>
+   <h3>Free for small games. One simple subscription for bigger games.</h3>
+   <div class="cards three">
+    <div class="card"><div class="tier">Free</div><div class="amt">Up to 9 players</div><p>Every feature, up to 9 players.</p></div>
+    <div class="card"><div class="tier">Monthly</div><div class="amt">C$5.99 / US$4.99 a month</div><p>Games with 10 or more players need a subscription through the Mac App Store.</p></div>
+    <div class="card gold"><div class="tier">Founding price</div><div class="amt">C$39.99 / US$29.99 a year</div><p>For yearly subscriptions started by 31 March 2027. Keep it for as long as your subscription stays active. New yearly subscriptions after that are C$59.99 / US$49.99 a year.</p></div>
+   </div>
+   <p class="fine">Prices in other countries are set by the Mac App Store. Your price, including any tax, is shown in the App Store before you buy.</p>
+  </div>
+ </div>
+</section>
+<footer>
+ <nav class="legal" aria-label="Legal"><a href="../privacy/">Privacy</a><a href="../terms/">Terms of Use</a><a href="../support/">Support</a><a href="mailto:info@queensix.ca">Contact</a></nav>
+ <div class="small">
+  <p>&copy; 2026 Thunder Project Consulting Ltd. QueenSix is a product of Thunder Project Consulting Ltd.</p>
+  <p>QueenSix is software for organising home poker leagues and tracking league results. It is not a gambling operator or wagering platform, takes no bets, holds no money and awards no prizes. Organisers are responsible for running their events lawfully. Use of QueenSix is subject to our <a href="../terms/">Terms of Use</a>.</p>
+  <p>The app screens in the film are real QueenSix screens from a test league with made-up players, edited to hide money amounts. The room and the wooden figures were made with AI image tools; the cursor is an illustration.</p>
+  <p>Mac and Mac App Store are trademarks of Apple Inc., registered in the U.S. and other countries. All other trademarks belong to their owners.</p>
+ </div>
+</footer>
+<script src="film.js"></script>
+</body>
+</html>
