@@ -94,7 +94,9 @@ body.lap .copy{width:270px}body.lap .copy h1{font-size:32px}
 }
 
 @media (prefers-reduced-motion: reduce){.cursor,.copy,.copy p,.pager i,.cursor:after{transition:none!important}}
-/* a visible way back to the home page (Wayne 10 Dec: "I couldn't find a way back") */
+.logo{transition:height .35s}
+body.lap .logo{height:50px}
+body.lap .copy{width:252px}
 .top .home{display:flex;align-items:center;gap:12px;line-height:0;text-decoration:none;min-height:44px}
 .top .back{font:600 15px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:#e9c46a;padding:8px 12px;border:1px solid rgba(233,196,106,.45);border-radius:999px;background:rgba(18,13,10,.55);white-space:nowrap;line-height:1}
 .top .home:hover .back,.top .home:focus-visible .back{background:rgba(233,196,106,.16)}
